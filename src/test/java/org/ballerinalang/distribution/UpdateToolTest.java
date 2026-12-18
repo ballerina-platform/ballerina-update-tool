@@ -137,7 +137,7 @@ public class UpdateToolTest {
         args.add("dist");
         args.add("-h");
         output = TestUtils.executeCommand(args);
-        Assert.assertTrue(output.contains("update     Update to the latest patch version of the active distribution"));
+        Assert.assertTrue(output.contains("update     Update to the latest version of the active distribution"));
         Assert.assertTrue(output.contains("pull       Fetch a distribution and set it as the active version"));
 
         args.remove(args.size() - 1);

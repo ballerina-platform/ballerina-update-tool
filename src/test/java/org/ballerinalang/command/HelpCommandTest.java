@@ -42,7 +42,7 @@ public class HelpCommandTest extends CommandTest {
         helpCommand.setPrintStream(testStream);
         new CommandLine(helpCommand).parse("dist");
         helpCommand.execute();
-        Assert.assertTrue(outContent.toString().contains("update     Update to the latest patch version of the active distribution"));
+        Assert.assertTrue(outContent.toString().contains("update     Update to the latest version of the active distribution"));
         Assert.assertTrue(outContent.toString().contains("pull       Fetch a distribution and set it as the active version"));
     }
 
