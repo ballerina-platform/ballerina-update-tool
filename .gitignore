@@ -37,5 +37,3 @@ out/
 .cache/
 trivy-results.sarif
 trivy-scan-target/
-config.bat
-node_modules
